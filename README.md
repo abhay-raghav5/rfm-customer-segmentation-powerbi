@@ -254,20 +254,6 @@ Dashboards/Ecommerce Customer and RFM Analysis.pbix
 
 Update the PostgreSQL connection details if required, then refresh the data model.
 
-## Screenshots
-
-### Home Page
-
-![Home Page](Home_page.png)
-
-### Business Overview
-
-![Business Overview](Overview_page.png)
-
-### RFM Analysis
-
-![RFM Analysis](RFM_Analysis.png)
-
 ## Future Improvements
 
 - Add cohort retention analysis
